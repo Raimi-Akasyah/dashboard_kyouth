@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Youth Dashboard - Cohort Records</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-logo">🚀 K-Youth</div>
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="/home" class="nav-link">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/talent-bank" class="nav-link">
+                    <span class="nav-icon">👥</span>
+                    <span>Talent Bank</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/resume-bank" class="nav-link">
+                    <span class="nav-icon">🏢</span>
+                    <span>Resume Bank</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/final-candidates" class="nav-link">
+                    <span class="nav-icon">✉️</span>
+                    <span>Final Candidates</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/cohort" class="nav-link active">
+                    <span class="nav-icon">✅</span>
+                    <span>Cohort</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="top-bar glass" style="padding: 20px; margin-bottom: 30px;">
+            <div>
+                <h1 style="font-size: 28px; margin-bottom: 5px;">K-Youth Cohort Records</h1>
+                <p style="color: var(--text-muted);">Browse cohort records directly from Airtable for Cohort 1 through Cohort 5.</p>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <select id="cohortSelect" style="min-width: 220px;">
+                <option value="1">Cohort 1</option>
+                <option value="2">Cohort 2</option>
+                <option value="3">Cohort 3</option>
+                <option value="4">Cohort 4</option>
+                <option value="5">Cohort 5</option>
+            </select>
+        </div>
+
+        <div class="glass" style="padding: 25px; overflow-x: auto;">
+            <table>
+                <thead></thead>
+                <tbody id="khazanahTableBody">
+                    <tr>
+                        <td colspan="9" style="text-align: center; padding: 40px;">
+                            <p style="color: var(--text-muted);">Loading cohort records...</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="text-align: center; color: var(--text-muted); padding: 20px; margin-top: 30px;">
+            <p>K-Youth Dashboard © 2024 | All rights reserved</p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/airtable_helpers.js"></script>
+    <script src="js/khazanah.js"></script>
+</body>
+</html>

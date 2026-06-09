@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Youth Dashboard - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-logo">🚀 K-Youth</div>
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="/home" class="nav-link active">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/talent-bank" class="nav-link">
+                    <span class="nav-icon">👥</span>
+                    <span>Talent Bank</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/resume-bank" class="nav-link">
+                    <span class="nav-icon">🏢</span>
+                    <span>Resume Bank</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/final-candidates" class="nav-link">
+                    <span class="nav-icon">✉️</span>
+                    <span>Final Candidates</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/cohort" class="nav-link">
+                    <span class="nav-icon">✅</span>
+                    <span>Cohort</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Top Bar -->
+        <div class="top-bar glass" style="padding: 20px;">
+            <div>
+                <h1 style="font-size: 28px; margin-bottom: 5px;">Dashboard</h1>
+                <p style="color: var(--text-muted);">Welcome back to your youth management dashboard</p>
+            </div>
+            <div class="user-profile">
+                <div class="avatar">👤</div>
+                <div>
+                    <p style="font-weight: 600;">Admin User</p>
+                    <p style="color: var(--text-muted); font-size: 12px;">admin@kyouth.com</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Statistics Cards -->
+        <div class="stats-grid">
+            <div class="stat-card glass">
+                <div class="stat-number" id="totalParticipants">0</div>
+                <div class="stat-label">Total Participants</div>
+            </div>
+            
+            <div class="stat-card glass">
+                <div class="stat-number" id="activeParticipants">0</div>
+                <div class="stat-label">Active Members</div>
+            </div>
+            
+            <div class="stat-card glass">
+                <div class="stat-number" id="inactiveParticipants">0</div>
+                <div class="stat-label">Inactive Members</div>
+            </div>
+            
+            <div class="stat-card glass">
+                <div class="stat-number" id="newThisMonth">0</div>
+                <div class="stat-label">New This Month</div>
+            </div>
+        </div>
+        
+        <!-- Charts -->
+        <div class="charts-grid">
+            <!-- Line Chart: Participants Trend -->
+            <div class="chart-card glass">
+                <h3 class="chart-title">Participants Growth Trend</h3>
+                <canvas id="participantsTrendChart"></canvas>
+            </div>
+            
+            <!-- Doughnut Chart: Status Distribution -->
+            <div class="chart-card glass">
+                <h3 class="chart-title">Status Distribution</h3>
+                <canvas id="statusDistributionChart"></canvas>
+            </div>
+        </div>
+        
+        <!-- Performance Chart -->
+        <div class="chart-card glass" style="margin-bottom: 30px;">
+            <h3 class="chart-title">Weekly Performance</h3>
+            <canvas id="performanceChart"></canvas>
+        </div>
+        
+        <!-- Footer -->
+        <div style="text-align: center; color: var(--text-muted); padding: 20px;">
+            <p>K-Youth Dashboard © 2024 | All rights reserved</p>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
